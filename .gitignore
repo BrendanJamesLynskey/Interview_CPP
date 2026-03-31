@@ -1,0 +1,85 @@
+# Compiled Object Files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.elf
+*.app
+
+# Build Directories
+/build/
+/cmake-build-debug/
+/cmake-build-release/
+/cmake-build-relwithdebinfo/
+/cmake-build-minsizerel/
+/dist/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.cache/
+*.user
+*.pro.user
+
+# Visual Studio
+.vs/
+.vsbuild/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+
+# Clion
+cmake-build-*/
+.idea/
+
+# GCC
+.deps/
+
+# Dependencies
+vcpkg_installed/
+conan/
+
+# Debug and Test Files
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Temporary Files
+*.tmp
+*.bak
+*.log
+*.aps
+*.idb
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS Files
+Thumbs.db
+.Spotlight-V100
+.Trashes
