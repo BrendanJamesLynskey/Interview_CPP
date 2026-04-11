@@ -39,6 +39,7 @@ Modern language features introduced in C++17, C++20, and beyond:
 - **lambda_expressions.md** - Lambda syntax, closures, and functional programming patterns
 - **auto_and_decltype.md** - Type deduction and decltype usage
 - **structured_bindings.md** - Structured bindings and tuple decomposition
+- **concepts_and_ranges.md** - C++20 concepts, requires clauses, and the ranges library
 - **coding_challenges/** - Challenges on move-aware containers, lambda patterns, and optional/expected types
 
 ### 03 Templates and Metaprogramming
