@@ -118,6 +118,10 @@ This repository is structured to support multiple learning approaches:
 - CppReference (https://en.cppreference.com/)
 - C++ Standards Committee papers (https://open-std.org/jtc1/sc22/wg21/)
 
+## Related Repositories
+
+- **[C++ Performance Models with SystemC TLM-2.0](https://brendanjameslynskey.github.io/SimEng_03_SystemC_TLM_Models/)** — modern C++17 applied to a SystemC TLM-2.0 accelerator model, with GoogleTest and sanitizers; code in [SystemC_Accelerator_Model](https://github.com/BrendanJamesLynskey/SystemC_Accelerator_Model) ([Simulation Engineering Toolkit](https://github.com/BrendanJamesLynskey/SimEng_Hub_Toolkit))
+
 ## Contributing
 
 Contributions are welcome! If you find errors, have suggestions for additional topics, or want to add coding challenges:
